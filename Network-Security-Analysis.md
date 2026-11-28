@@ -1,7 +1,7 @@
 # SWYNEX Internship – Task 2
 # Network Security Analysis
 
-**Research by:** NIKHIL
+**Research by:** NIKHIL DOGRA
 **Platform:** Kali Linux
 **Tools:** tcpdump 4.99.6, TShark 4.6.6
 
