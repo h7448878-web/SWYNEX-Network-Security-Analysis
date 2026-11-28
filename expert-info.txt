@@ -1,0 +1,29 @@
+
+Warns (18)
+=============
+   Frequency      Group           Protocol  Summary
+           3   Sequence                TCP  ACKed segment that wasn't captured (common at capture start)
+           8   Sequence                TCP  Connection reset (RST)
+           2   Sequence                TCP  D-SACK Sequence
+           3   Sequence                TCP  Previous segment(s) not captured (common at capture start)
+           2   Sequence                TCP  This frame is a (suspected) out-of-order segment
+
+Notes (74)
+=============
+   Frequency      Group           Protocol  Summary
+          48   Protocol                TCP  This packet's length exceeds MSS (common with TSO or incomplete conversations)
+           6   Sequence                TCP  This frame initiates the connection closing
+           4   Sequence                TCP  This frame undergoes the connection closing
+           6   Sequence                TCP  This frame is a (suspected) retransmission
+           3   Sequence                TCP  Ambiguous ACK following Karn's definition
+           5   Sequence                TCP  Duplicate ACK (#1)
+           1   Sequence                TCP  This frame is a (suspected) spurious retransmission
+           1   Sequence                TCP  Duplicate ACK (#2)
+
+Chats (35)
+=============
+   Frequency      Group           Protocol  Summary
+          10   Sequence                TCP  Connection finish (FIN)
+           8   Sequence                TCP  Connection establish request (SYN): server port 443
+           8   Sequence                TCP  Connection establish acknowledge (SYN+ACK): server port 443
+           9 Deprecated                TLS  This legacy_version field MUST be ignored. The supported_versions extension is present and MUST be used instead.

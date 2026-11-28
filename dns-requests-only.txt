@@ -1,0 +1,12 @@
+37	10.147.224.138	chatgpt.com
+38	10.147.224.138	chatgpt.com
+39	10.147.224.138	chatgpt.com
+91	10.147.224.138	rr2---sn-gwpa-na8s.googlevideo.com
+221	10.147.224.138	example.com
+223	10.147.224.138	example.com
+224	10.147.224.138	example.com
+255	10.147.224.138	www.wikipedia.org
+256	10.147.224.138	www.wikipedia.org
+298	10.147.224.138	patterns.wdp.brave.com
+299	10.147.224.138	patterns.wdp.brave.com
+300	10.147.224.138	patterns.wdp.brave.com
