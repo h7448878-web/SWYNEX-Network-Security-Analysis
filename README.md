@@ -1,6 +1,6 @@
 # SWYNEX – Network Security Analysis
 
-**Research by NIKHIL**
+**Research by NIKHIL DOGRA**
 
 ## Overview
 
